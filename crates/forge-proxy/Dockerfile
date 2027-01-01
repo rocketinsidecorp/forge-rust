@@ -13,7 +13,7 @@
 # the image built from this file. The Rust tag matches rust-toolchain.toml, and
 # crates/forge/tests/supply_chain.rs fails when it or a digest is missing.
 
-FROM rust:1.98.1-slim-trixie@sha256:4cd829461bd5c4d511c32e269da9cb8929223b666519d8004e35fc8d1d771ab7 AS build
+FROM rust:1.101.0-slim-trixie@sha256:80ef3a39857119e38e07dec5b547e64e0834a0454a94786fd3b4addf82d18f97 AS build
 WORKDIR /src
 COPY . .
 # Cargo.lock is required: the image is built from the reviewed dependency graph.
